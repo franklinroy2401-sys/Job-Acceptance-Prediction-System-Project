@@ -147,7 +147,6 @@ pip install-r requirements.txt
 *Academic machine learning projects
 *Data science portfolio demonstration
 
-## 💻 Author
-Franklin Roy
-Data Science Enthusiast | Machine Learning Learner
+
+
 
